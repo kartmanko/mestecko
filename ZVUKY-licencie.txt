@@ -1,0 +1,44 @@
+Zvukové efekty v hre. Všetky pôvodné nahrávky majú licenciu CC0 (voľné použitie).
+
+kefka: ESC-50 / freesound.org zvuk č. 118069
+cesat: github.com/Robj1925/free-sfx-library sounds/lavender-cc0-sounds/bb - Toolbox Rummaging (Sept 2021)/Big Metal Brush 3.wav
+leje: ESC-50 / freesound.org zvuk č. 51433
+vrie: github.com/Robj1925/free-sfx-library sounds/lavender-cc0-sounds/40-cc0-water-splash-slime-sfx/loop_water_01.ogg
+prazi: ESC-50 / freesound.org zvuk č. 17367
+sprcha: ESC-50 / freesound.org zvuk č. 21189
+vrtacka: ESC-50 / freesound.org zvuk č. 159346
+strojcek: ESC-50 / freesound.org zvuk č. 159346
+fen: ESC-50 / freesound.org zvuk č. 159346
+hryz0: github.com/Robj1925/free-sfx-library sounds/lavender-cc0-sounds/80-CC0-creature-SFX/eat_01.ogg
+hryz1: github.com/Robj1925/free-sfx-library sounds/lavender-cc0-sounds/80-CC0-creature-SFX/eat_02.ogg
+hryz2: github.com/Robj1925/free-sfx-library sounds/lavender-cc0-sounds/80-CC0-creature-SFX/eat_04.ogg
+cmuk0: github.com/Robj1925/free-sfx-library sounds/lavender-cc0-sounds/40-cc0-water-splash-slime-sfx/slime_01.ogg
+cmuk1: github.com/Robj1925/free-sfx-library sounds/lavender-cc0-sounds/40-cc0-water-splash-slime-sfx/slime_04.ogg
+cmuk2: github.com/Robj1925/free-sfx-library sounds/lavender-cc0-sounds/40-cc0-water-splash-slime-sfx/slime_03.ogg
+spla0: github.com/Robj1925/free-sfx-library sounds/lavender-cc0-sounds/40-cc0-water-splash-slime-sfx/splash_01.ogg
+spla1: github.com/Robj1925/free-sfx-library sounds/lavender-cc0-sounds/40-cc0-water-splash-slime-sfx/splash_02.ogg
+kvap: ESC-50 / freesound.org zvuk č. 156907
+skrup0: github.com/Robj1925/free-sfx-library sounds/lavender-cc0-sounds/100-CC0-wood-metal-SFX/wood_cracking_01.ogg
+skrup1: github.com/Robj1925/free-sfx-library sounds/lavender-cc0-sounds/100-CC0-wood-metal-SFX/wood_cracking_02.ogg
+noznice0: github.com/Robj1925/free-sfx-library sounds/lavender-cc0-sounds/bb - Smol Mechanisms (May 2021)/Jagged Scissors 1.wav
+noznice1: github.com/Robj1925/free-sfx-library sounds/lavender-cc0-sounds/bb - Smol Mechanisms (May 2021)/Jagged Scissors 2.wav
+noznice2: github.com/Robj1925/free-sfx-library sounds/lavender-cc0-sounds/bb - Smol Mechanisms (May 2021)/Jagged Scissors 3.wav
+noz0: github.com/Robj1925/free-sfx-library sounds/lavender-cc0-sounds/Micro Pack - Kitchen Knives/Big Knife - Tap 2.wav
+noz1: github.com/Robj1925/free-sfx-library sounds/lavender-cc0-sounds/kenney_rpgaudio/Audio/chop.ogg
+latka0: github.com/Robj1925/free-sfx-library sounds/lavender-cc0-sounds/kenney_rpgaudio/Audio/cloth1.ogg
+latka1: github.com/Robj1925/free-sfx-library sounds/lavender-cc0-sounds/kenney_rpgaudio/Audio/cloth2.ogg
+latka2: github.com/Robj1925/free-sfx-library sounds/lavender-cc0-sounds/kenney_rpgaudio/Audio/cloth3.ogg
+hrniec: github.com/Robj1925/free-sfx-library sounds/lavender-cc0-sounds/kenney_rpgaudio/Audio/metalPot1.ogg
+drevo0: github.com/Robj1925/free-sfx-library sounds/lavender-cc0-sounds/kenney_impactsounds/Audio/impactWood_medium_000.ogg
+drevo1: github.com/Robj1925/free-sfx-library sounds/lavender-cc0-sounds/kenney_impactsounds/Audio/impactWood_medium_001.ogg
+drevo2: github.com/Robj1925/free-sfx-library sounds/lavender-cc0-sounds/kenney_impactsounds/Audio/impactWood_medium_002.ogg
+drevo3: github.com/Robj1925/free-sfx-library sounds/lavender-cc0-sounds/kenney_impactsounds/Audio/impactWood_medium_003.ogg
+krava: ESC-50 / freesound.org zvuk č. 163727
+ovca: ESC-50 / freesound.org zvuk č. 182508
+prasa: ESC-50 / freesound.org zvuk č. 158746
+kura: ESC-50 / freesound.org zvuk č. 232495
+macka: ESC-50 / freesound.org zvuk č. 110011
+pes: ESC-50 / freesound.org zvuk č. 118072
+smiech: ESC-50 / freesound.org zvuk č. 164243
+tlesk: ESC-50 / freesound.org zvuk č. 76408
+chrapk: ESC-50 / freesound.org zvuk č. 234145
